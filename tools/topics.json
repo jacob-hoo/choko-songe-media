@@ -6019,36 +6019,6 @@
     "source": "출처: Bratman 외(2015), PNAS"
   },
   {
-    "id": "088-habit-43",
-    "type": "list",
-    "title": "하루의 절반 가까이는\n습관이에요",
-    "hook": "오늘 한 일,\n몇 %가 습관일까요?",
-    "items": [
-      "대학생들이 한 시간마다 한 일을 적었어요",
-      "약 43%는 거의 매일 같은 곳에서 한 일",
-      "생각은 딴 데 두고 하던 행동이었어요"
-    ],
-    "bubble": "좋은 습관 하나 심기",
-    "speaker": "song-e",
-    "source": "출처: Wood·Quinn·Kashy(2002), J. of Personality and Social Psychology"
-  },
-  {
-    "brand": "silver",
-    "speaker": "silver",
-    "id": "s118-checkup-1960",
-    "type": "list",
-    "badge": "봄날 수첩 · 몇 년생 시리즈 24",
-    "title": "1960년생 부모님\n66세 건강검진",
-    "hook": "1960년생,\n66세 검진 받으셨나요?",
-    "items": [
-      "2026년은 짝수년생 검진 차례",
-      "만 66세엔 노인신체기능검사가 더해져요",
-      "올해 검진은 12월 31일까지"
-    ],
-    "bubble": "공단 1577-1000",
-    "source": "출처: 국민건강보험공단 건강검진 안내"
-  },
-  {
     "brand": "silver",
     "speaker": "silver",
     "id": "s119-survivor-end",
@@ -6062,67 +6032,6 @@
     ],
     "bubble": "공단 1355에 물어봐요",
     "source": "출처: 국민연금법 제75조"
-  },
-  {
-    "brand": "silver",
-    "speaker": "silver",
-    "id": "s120-fasting-glucose",
-    "type": "list",
-    "title": "검진표 공복혈당\n이 숫자를 봐요",
-    "hook": "아버지 공복혈당,\n100 넘으세요?",
-    "items": [
-      "100 미만이면 정상",
-      "100~125는 공복혈당장애",
-      "126 이상은 당뇨병 의심"
-    ],
-    "bubble": "진료 때 같이 봐요",
-    "source": "출처: 질병관리청 국가건강정보포털 당뇨병"
-  },
-  {
-    "brand": "mom",
-    "speaker": "mom",
-    "id": "h118-burner-grate",
-    "type": "list",
-    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 24",
-    "title": "가스레인지 삼발이\n10분 닦기",
-    "hook": "가스레인지 삼발이,\n10분이면 닦일까요?",
-    "items": [
-      "삼발이 빼서 따뜻한 물에 담그기",
-      "베이킹소다 뿌려 10분 불리기",
-      "솔로 문지르고 물기까지 말리기"
-    ],
-    "bubble": "불리면 쉽게 떨어져요",
-    "source": "엄마는 늦깎이 대학생 살림노트"
-  },
-  {
-    "brand": "mom",
-    "speaker": "mom",
-    "id": "h119-generation",
-    "type": "list",
-    "title": "읽기만 하지 말고\n채워 써 봐요",
-    "hook": "그냥 읽기 vs\n빈칸 채워 쓰기?",
-    "items": [
-      "단어 짝을 그냥 읽은 사람과",
-      "첫 글자만 보고 채운 사람을 비교",
-      "직접 채운 쪽이 더 잘 기억했어요"
-    ],
-    "bubble": "빈칸 노트 만들어요",
-    "source": "출처: Slamecka·Graf(1978), J. of Experimental Psychology"
-  },
-  {
-    "brand": "mom",
-    "speaker": "mom",
-    "id": "h120-kettle",
-    "type": "list",
-    "title": "전기포트 물때\n구연산 한 스푼",
-    "hook": "전기포트 바닥,\n하얀 물때 있나요?",
-    "items": [
-      "물 가득 + 구연산 1스푼",
-      "끓이고 1시간 그대로 두기",
-      "버리고 맹물로 두 번 끓여 헹구기"
-    ],
-    "bubble": "한 달에 한 번",
-    "source": "엄마는 늦깎이 대학생 살림노트"
   },
   {
     "brand": "ssi",
@@ -6198,5 +6107,96 @@
     ],
     "bubble": "겨울에 들어서요",
     "source": "출처: 한국민족문화대백과사전 「절기」"
+  },
+  {
+    "id": "089-popcorn-habit",
+    "type": "list",
+    "title": "습관은\n장소가 불러요",
+    "hook": "눅눅한 팝콘,\n습관이면 먹을까요?",
+    "items": [
+      "영화관에서 늘 팝콘 먹던 사람들은",
+      "일주일 된 눅눅한 팝콘도 비슷하게 먹었어요",
+      "회의실이나 안 쓰는 손으로는 덜 먹었어요"
+    ],
+    "bubble": "장소부터 바꿔요",
+    "speaker": "song-e",
+    "source": "출처: Neal 외(2011), Personality and Social Psychology Bulletin"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s121-retire-1967",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 24",
+    "title": "1967년생 아버지\n정년은 몇 살",
+    "hook": "1967년생 아버지,\n정년 몇 살이에요?",
+    "items": [
+      "법은 정년을 60세 이상으로 정해요",
+      "60세 미만이면 60세로 봐요",
+      "1967년생은 2027년에 60세"
+    ],
+    "bubble": "취업규칙 확인해요",
+    "source": "출처: 고령자고용법 제19조"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s122-driving-vision",
+    "type": "list",
+    "title": "운전면허\n시력 기준",
+    "hook": "아버지 시력,\n운전 기준 0.5 넘나요?",
+    "items": [
+      "2종은 두 눈 뜨고 0.5 이상",
+      "1종은 두 눈 0.8, 한쪽씩 0.5 이상",
+      "안경 쓴 교정시력도 인정돼요"
+    ],
+    "bubble": "적성검사 때 확인",
+    "source": "출처: 도로교통법 시행령 제45조"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h121-bath-fan",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 24",
+    "title": "욕실 환풍기 덮개\n10분 닦기",
+    "hook": "욕실 환풍기 덮개,\n10분이면 닦일까요?",
+    "items": [
+      "전원 끄고 덮개만 빼기",
+      "주방세제 푼 물에 솔로 닦기",
+      "바짝 말려서 다시 끼우기"
+    ],
+    "bubble": "먼지 줄이 사라져요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h122-chunking",
+    "type": "list",
+    "title": "외울 땐\n묶어서 외워요",
+    "hook": "숫자 11개,\n한 번에 외워지나요?",
+    "items": [
+      "한 번에 붙잡는 건 7개 안팎",
+      "그래서 묶음으로 나누면 쉬워요",
+      "010-1234-5678처럼 끊어 외우기"
+    ],
+    "bubble": "3~4개씩 묶어요",
+    "source": "출처: Miller(1956), Psychological Review"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h123-plastic-bags",
+    "type": "list",
+    "title": "비닐봉지\n이렇게 모아요",
+    "hook": "서랍 속 비닐봉지,\n몇 장인가요?",
+    "items": [
+      "길게 접어 세모로 접기",
+      "빈 티슈 상자 하나에 모으기",
+      "상자가 차면 더 모으지 않기"
+    ],
+    "bubble": "상자 하나만큼만",
+    "source": "엄마는 늦깎이 대학생 살림노트"
   }
 ]
