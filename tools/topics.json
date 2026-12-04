@@ -6418,5 +6418,225 @@
     ],
     "bubble": "초여름 명절이에요",
     "source": "출처: 한국민족문화대백과사전 「단오」"
+  },
+  {
+    "id": "m055-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "토요일 아침,\n오늘은 뭘 안 할래요?",
+    "body": "해야 할 일 말고\n안 해도 되는 일\n\n하나만 지우고\n쉬어 가요.",
+    "bubble": "하나만 내려놔요",
+    "speaker": "song-e",
+    "source": "초코송이 아침 한 줄 #055"
+  },
+  {
+    "id": "092-gratitude-visit",
+    "type": "list",
+    "title": "고마운 사람에게\n편지를 전해요",
+    "hook": "고마운 분께 편지,\n기분이 얼마나 갈까요?",
+    "items": [
+      "편지를 써서 직접 읽어 드렸어요",
+      "다섯 연습 중 바로 오른 폭이 가장 컸어요",
+      "좋아진 기분은 한 달쯤 이어졌어요"
+    ],
+    "bubble": "오늘 한 줄 써 봐요",
+    "speaker": "choko",
+    "source": "출처: Seligman 외(2005), American Psychologist"
+  },
+  {
+    "id": "093-origami",
+    "type": "list",
+    "title": "내가 만든 건\n남 눈엔 달라요",
+    "hook": "내가 접은 종이학,\n남도 그 값에 살까요?",
+    "items": [
+      "직접 종이접기를 한 사람들은",
+      "자기 작품 값을 높게 불렀어요",
+      "남들은 같은 작품에 훨씬 낮게 불렀어요"
+    ],
+    "bubble": "내 눈엔 명작이죠",
+    "speaker": "song-e",
+    "source": "출처: Norton·Mochon·Ariely(2012), J. of Consumer Psychology"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s126-silver-loan",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 26",
+    "title": "60세 넘은 부모님\n급전 빌리는 곳",
+    "hook": "연금 받는 60세 부모님,\n급전은 어디서?",
+    "items": [
+      "만 60세 이상 국민연금 수급자라면",
+      "의료비·전월세 보증금 등에 빌려요",
+      "연금 1년 치 2배, 최고 1,000만 원"
+    ],
+    "bubble": "금리는 분기마다 확인",
+    "source": "출처: 국민연금공단 노후긴급자금 대부"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s127-dependent-pension",
+    "type": "list",
+    "title": "연금에 붙는\n부양가족연금",
+    "hook": "아버지 연금에,\n어머니 몫도 붙나요?",
+    "items": [
+      "노령연금 받는 분에게 배우자가 있으면",
+      "부양가족연금이 더해져요",
+      "배우자도 연금을 받으면 빠져요"
+    ],
+    "bubble": "연금 통지서 확인",
+    "source": "출처: 국민연금법 제52조, 국민연금공단"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s128-sugar-50g",
+    "type": "list",
+    "title": "가공식품 당류\n하루 이만큼",
+    "hook": "아버지 단 음료,\n당류 50g 넘으세요?",
+    "items": [
+      "가공식품 당류는 하루 열량의 10% 이내",
+      "2,000kcal 기준 약 50g",
+      "영양성분표 '당류' 칸을 봐요"
+    ],
+    "bubble": "음료 하나씩 확인",
+    "source": "출처: 식품의약품안전처 당류 저감 안내"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h127-tumbler-lid",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 26",
+    "title": "텀블러 뚜껑\n10분 씻기",
+    "hook": "텀블러 뚜껑 패킹,\n10분이면 깨끗해질까요?",
+    "items": [
+      "뚜껑에서 고무 패킹을 빼요",
+      "세제 푼 미지근한 물에 담가 솔질",
+      "바짝 말린 뒤 다시 끼워요"
+    ],
+    "bubble": "패킹 밑 물때까지",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h128-short-answer",
+    "type": "list",
+    "title": "연습 문제는\n주관식으로",
+    "hook": "시험 연습,\n객관식 vs 주관식?",
+    "items": [
+      "답을 직접 써 보며 연습한 쪽이",
+      "보기 고르기로 연습한 쪽보다",
+      "최종 시험을 더 잘 봤어요"
+    ],
+    "bubble": "답을 먼저 써 봐요",
+    "source": "출처: Kang 외(2007), European Journal of Cognitive Psychology"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h129-umbrella",
+    "type": "list",
+    "title": "현관 우산\n정리하기",
+    "hook": "현관 우산꽂이,\n몇 개 꽂혀 있나요?",
+    "items": [
+      "망가진 우산부터 골라 내요",
+      "식구 수만큼만 남겨요",
+      "작은 우산은 가방 옆 칸에"
+    ],
+    "bubble": "현관이 넓어져요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "ssi",
+    "speaker": "ssi",
+    "id": "g-ssi-037-void-refund",
+    "type": "list",
+    "title": "무효인 보험\n낸 보험료는",
+    "hook": "무효가 된 보험,\n보험료 돌려받나요?",
+    "items": [
+      "계약 전부나 일부가 무효이고",
+      "계약자·피보험자가 선의·무중과실이면",
+      "보험료 전부나 일부 반환 청구"
+    ],
+    "bubble": "계약 서류부터 확인",
+    "source": "출처: 상법 제648조(국가법령정보센터)"
+  },
+  {
+    "brand": "ssi",
+    "speaker": "ssi",
+    "id": "g-ssi-038-coverage-start",
+    "type": "list",
+    "title": "보장은\n언제부터 시작",
+    "hook": "보험 가입한 날,\n바로 보장되나요?",
+    "items": [
+      "다른 약정이 없으면",
+      "보험사 책임은 최초 보험료를",
+      "받은 때부터 시작해요"
+    ],
+    "bubble": "첫 보험료 날짜 확인",
+    "source": "출처: 상법 제656조(국가법령정보센터)"
+  },
+  {
+    "brand": "ssi",
+    "speaker": "ssi",
+    "id": "g-ssi-039-no-disadvantage",
+    "type": "list",
+    "title": "불리한 특약은\n바꿀 수 없어요",
+    "hook": "나에게 불리한 특약,\n그대로 유효할까요?",
+    "items": [
+      "상법 보험편 규정은 특약으로",
+      "계약자·피보험자·수익자에게",
+      "불리하게 바꾸지 못해요"
+    ],
+    "bubble": "재보험·해상보험은 예외",
+    "source": "출처: 상법 제663조(국가법령정보센터)"
+  },
+  {
+    "brand": "tojung",
+    "speaker": "tojung",
+    "id": "g-tj-039-chilseok",
+    "type": "list",
+    "title": "음력 7월 7일\n칠석",
+    "hook": "견우·직녀 만나는 날,\n음력 며칠일까요?",
+    "items": [
+      "칠석, 음력 7월 7일 세시풍속",
+      "오작교에서 한 해 한 번 만나는 날",
+      "북두칠성에 장수를 빌었어요"
+    ],
+    "bubble": "홀수 7이 겹친 날",
+    "source": "출처: 한국민족문화대백과사전 「칠석」"
+  },
+  {
+    "brand": "tojung",
+    "speaker": "tojung",
+    "id": "g-tj-040-samjit",
+    "type": "list",
+    "title": "음력 3월 3일\n삼짇날",
+    "hook": "제비 돌아오는 날,\n음력 며칠일까요?",
+    "items": [
+      "삼짇날, 음력 3월 3일 명절",
+      "들판에서 꽃놀이·새 풀 밟기",
+      "그래서 답청절이라고도 해요"
+    ],
+    "bubble": "봄맞이 명절",
+    "source": "출처: 한국민족문화대백과사전 「삼짇날」"
+  },
+  {
+    "brand": "tojung",
+    "speaker": "tojung",
+    "id": "g-tj-041-jungyang",
+    "type": "list",
+    "title": "음력 9월 9일\n중양",
+    "hook": "음력 9월 9일,\n무슨 날일까요?",
+    "items": [
+      "중양, 양수 9가 겹친 날",
+      "중구라고도 불러요",
+      "단풍·국화 즐기기 좋은 때"
+    ],
+    "bubble": "가을 명절이에요",
+    "source": "출처: 한국민족문화대백과사전 「중양」"
   }
 ]
