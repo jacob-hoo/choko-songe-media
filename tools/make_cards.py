@@ -239,7 +239,23 @@ def render_follow(t, png):
     y0 = H - SAFE_BOTTOM - 470
     d.rounded_rectangle((SIDE - 20, y0, W - SAFE_RIGHT + 20, y0 + 120), radius=60, fill=accent)
     d.text(((W - SAFE_RIGHT + SIDE) / 2 - d.textlength(msg + " ＋", font=ff) / 2, y0 + 30), msg + " ＋", font=ff, fill=(255, 255, 255))
+    credit(d)
     return img
+
+
+# 제작 표시(XOP-20261101-3PLUS3, 2026-12-07~ 새 원본만): 마지막 장면 팔로우 띠 바로 아래 오른쪽에 작게.
+# 위 200·아래 380·오른쪽 140 UI 영역 밖. 기존 원본·예약은 다시 만들지 않는다.
+CREDIT_TEXT = "Claude 제작"
+
+
+def credit(d):
+    cf = font(26, True)
+    tw = d.textlength(CREDIT_TEXT, font=cf)
+    x1 = W - SAFE_RIGHT - 10
+    y0 = H - SAFE_BOTTOM - 470 + 120 + 16
+    d.rounded_rectangle((x1 - tw - 32, y0, x1, y0 + 46), radius=23, fill=(40, 40, 40))
+    d.text((x1 - tw - 16, y0 + 7), CREDIT_TEXT, font=cf, fill=(255, 255, 255))
+    return (x1 - tw - 32, y0, x1, y0 + 46)
 
 
 # 첫 장면 시험(2026-11-01): 초코송이만 움직이는 첫 장면, 봄날·엄마는 11/08 판정까지 질문 장면 유지.
