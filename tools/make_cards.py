@@ -128,7 +128,7 @@ def draw_character(img, speaker, box, brand="choko"):
             emblem(img, (x0 + x1) // 2, (y0 + y1) // 2, r, b["speakers"][speaker], b.get("emblem", "?"))
 
 
-def render_hook(t):
+def _legacy_render_hook(t):
     """첫 1.2초 장면: 제목만 크게. 인스타 3초 시청률이 2~35%라 첫 화면에 글을 다 보이지 않는다(2026-10-26)."""
     b = BRANDS[t.get("brand", "choko")]
     img = Image.new("RGB", (W, H), b["bg"])
@@ -148,7 +148,7 @@ def render_hook(t):
     return img
 
 
-def render(t, upto=None):
+def _legacy_render(t, upto=None):
     """upto: 목록형에서 앞의 몇 항목만 보이게(하나씩 나타나는 장면용)."""
     b = BRANDS[t.get("brand", "choko")]
     BG_, INK_, SUB_ = b["bg"], b["ink"], b["sub"]
@@ -228,7 +228,7 @@ FOLLOW = {
 }
 
 
-def render_follow(t, png):
+def _legacy_render_follow(t, png):
     """마지막 1.5초: 완성 카드 위에 팔로우 띠를 얹는다(2026-10-26 목표: 팔로워 증가)."""
     b = BRANDS[t.get("brand", "choko")]
     img = Image.open(png).convert("RGB")
@@ -256,6 +256,35 @@ def credit(d):
     d.rounded_rectangle((x1 - tw - 32, y0, x1, y0 + 46), radius=23, fill=(40, 40, 40))
     d.text((x1 - tw - 16, y0 + 7), CREDIT_TEXT, font=cf, fill=(255, 255, 255))
     return (x1 - tw - 32, y0, x1, y0 + 46)
+
+
+# ── 브랜드별 양식(대장님 지시 2026-12-07, BRAND-DIFFERENTIATION-20261207) ──
+# 새 편은 styles/ 의 브랜드별 렌더러로만 만든다. 렌더러가 없는 브랜드는 옛 공통 카드(_legacy_*)로
+# 돌아가지 않고 멈춘다. 옛 함수는 기존 원본 재현·비교용으로만 남긴다.
+class LegacyMasterBlocked(RuntimeError):
+    pass
+
+
+def _style(t):
+    from styles import RENDERERS
+    brand = t.get("brand", "choko")
+    if brand not in RENDERERS:
+        raise LegacyMasterBlocked(
+            f"{t['id']}: '{brand}' 브랜드 양식 렌더러가 없어 만들지 않음(옛 공통 카드 마스터 금지). "
+            "styles/ 에 렌더러를 만들고 실제 프레임 검수를 통과한 뒤 쓴다.")
+    return RENDERERS[brand]
+
+
+def render(t, upto=None):
+    return _style(t).render(t, upto)
+
+
+def render_hook(t):
+    return _style(t).render_hook(t)
+
+
+def render_follow(t, png):
+    return _style(t).render_follow(t, png, credit)
 
 
 # 첫 장면 시험(2026-11-01): 초코송이만 움직이는 첫 장면, 봄날·엄마는 11/08 판정까지 질문 장면 유지.

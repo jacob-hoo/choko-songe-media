@@ -24,6 +24,16 @@ TOPICS = ROOT / "topics.json"
 HIST = ROOT / "carousel_history.json"
 OUT = ROOT / "out" / "carousel"
 W, H = 1080, 1350
+# 브랜드별 양식(2026-12-07): 이 캐러셀·슬라이드 틀은 브랜드 색만 바꾸는 공통 카드라 새 편에 쓰지 않는다.
+# 브랜드별 캐러셀 양식을 만들고 실제 프레임 검수를 통과하기 전까지 build()가 멈춘다.
+LEGACY_BLOCKED = True
+
+
+def _guard(topic_id: str) -> None:
+    if LEGACY_BLOCKED:
+        raise SystemExit(f"{topic_id}: 정보 캐러셀/슬라이드는 브랜드별 양식 전환 대기(옛 공통 카드 금지, 2026-12-07). 만들지 않음.")
+
+
 ENDING = {
     "silver": "부모님께 이 게시물을 보내 드리세요.\n봄날 수첩을 팔로우하면 부모님 생활 정보를 매일 받아요.",
     "choko": "지금 필요한 가족에게 보내 주세요.\n초코송이를 팔로우하면 하루 한 장 지혜를 받아요.",
@@ -74,6 +84,7 @@ def pages(t: dict) -> list[tuple[str, str, bool]]:
 
 
 def build(topic_id: str) -> list[Path]:
+    _guard(topic_id)
     t = next(x for x in json.loads(TOPICS.read_text(encoding="utf-8")) if x["id"] == topic_id)
     brand = t.get("brand", "choko")
     b = BRANDS[brand]

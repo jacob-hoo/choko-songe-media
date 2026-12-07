@@ -15,6 +15,16 @@ from config import (ACCENT, BG, BRANDS, DISCLOSURE_SHORT, DM_ENABLED, FONT_BOLD,
                     H, INK, SCENE_SEC, W)
 
 
+# 브랜드별 양식(2026-12-07): 이 영상·캐러셀 틀은 두 브랜드가 같은 골격을 쓰는 공통 카드라 새 편에 쓰지 않는다.
+# 봄날·엄마 쿠팡 양식을 따로 만들고 실제 프레임 검수를 통과하기 전까지 멈춘다.
+LEGACY_BLOCKED = True
+
+
+def _guard(row: dict) -> None:
+    if LEGACY_BLOCKED:
+        raise SystemExit(f"{row.get('product_id', row.get('id', '?'))}: 쿠팡 영상·캐러셀은 브랜드별 양식 전환 대기(옛 공통 카드 금지, 2026-12-07). 만들지 않음.")
+
+
 def _font(path: str, size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(path, size)
 
@@ -125,6 +135,7 @@ def _chime(seconds: float) -> str:
 
 
 def render_video(row: dict, script: dict, out_mp4: Path) -> None:
+    _guard(row)
     img = _product_image(row.get("image", ""))
     price = f"{int(row['price']):,}원" if row["price"].isdigit() else ""
     scenes = [(script["hook"], row["name"], "")]
@@ -148,6 +159,7 @@ def render_video(row: dict, script: dict, out_mp4: Path) -> None:
 
 
 def render_carousel(row: dict, script: dict, out_dir: Path) -> list[Path]:
+    _guard(row)
     """쿠팡 상품 캐러셀 5장 (1080x1350).
 
     1장 훅+상품(상단 광고 표시) / 2~3장 편익 / 4장 맞는 사람·주의점 / 5장 댓글 키워드.
