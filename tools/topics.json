@@ -7987,5 +7987,140 @@
     ],
     "bubble": "젊은 남성 27명 실험이에요",
     "source": "출처: Winter 외(2007), NLM"
+  },
+  {
+    "id": "m064-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 둘째 월요일,\n따뜻한 물 한 잔?",
+    "body": "출근 준비 전\n따뜻한 물 한 잔\n\n손이 데워지면\n마음도 천천히 깨어나요.",
+    "bubble": "후~ 따뜻해",
+    "speaker": "choko",
+    "source": "초코송이 아침 한 줄 #064"
+  },
+  {
+    "id": "113-peak-end",
+    "type": "vs",
+    "title": "고통의 기억은\n끝이 정해요",
+    "hook": "찬물 60초 vs 90초,\n다시 한다면?",
+    "left_head": "60초 그대로",
+    "left": [
+      "14도 찬물 60초",
+      "바로 끝"
+    ],
+    "right_head": "60초 + 30초",
+    "right": [
+      "14도 찬물 60초",
+      "30초 더, 덜 차게"
+    ],
+    "bubble": "다수가 90초를 골랐어요",
+    "speaker": "song-e",
+    "source": "출처: Kahneman 외(1993), Psychological Science"
+  },
+  {
+    "id": "114-bed-socks",
+    "type": "list",
+    "title": "수면 양말 신고\n잔 날 밤",
+    "hook": "양말 신고 자면,\n몇 분 빨리 잠들까요?",
+    "items": [
+      "잠드는 시간 7.5분 빨라짐",
+      "총 수면 32분 늘어남",
+      "젊은 남성 6명, 23도 방"
+    ],
+    "bubble": "작은 실험이에요",
+    "speaker": "choko",
+    "source": "출처: Ko·Lee(2018), J Physiol Anthropol"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s153-basic-link-1961",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 35",
+    "title": "국민연금 받으면\n기초연금은",
+    "hook": "1961년생 국민연금,\n기초연금 깎이나요?",
+    "items": [
+      "1961년생 올해 만 65세",
+      "국민연금 많으면 감액 가능",
+      "줄어도 절반은 받아요"
+    ],
+    "bubble": "복지로에서 모의계산해요",
+    "source": "출처: 보건복지부 기초연금 안내"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s154-hapga-10y",
+    "type": "list",
+    "title": "부모님 모시려\n집 합치면",
+    "hook": "부모님과 합가해 2주택,\n양도세 나오나요?",
+    "items": [
+      "부모님 한 분 60세 이상",
+      "합친 날부터 10년 안",
+      "먼저 판 집은 1주택으로"
+    ],
+    "bubble": "세부 요건은 국세청 126",
+    "source": "출처: 소득세법 시행령 제155조 제4항"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s155-kf-mask",
+    "type": "list",
+    "title": "보건용 마스크\nKF 숫자 보기",
+    "hook": "부모님 마스크 KF,\n높을수록 좋아요?",
+    "items": [
+      "KF80은 80% 걸러요",
+      "높을수록 숨쉬기 힘들어요",
+      "숨차면 바로 벗으세요"
+    ],
+    "bubble": "지병은 의사와 상의해요",
+    "source": "출처: 질병관리청 미세먼지 Q&A"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h154-baseboard",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 35",
+    "title": "걸레받이 먼지\n10분 닦기",
+    "hook": "걸레받이 먼지,\n10분이면 닦일까요?",
+    "items": [
+      "마른 천으로 먼지 먼저",
+      "물걸레는 꽉 짜서",
+      "모서리는 면봉으로"
+    ],
+    "bubble": "한 방향으로 쭉 밀어요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h155-laptop-keys",
+    "type": "list",
+    "title": "노트북 자판\n틈새 청소",
+    "hook": "노트북 자판 틈,\n언제 닦으셨어요?",
+    "items": [
+      "전원 끄고 충전기 빼기",
+      "기울여 부스러기 털기",
+      "틈은 부드러운 솔로"
+    ],
+    "bubble": "물은 직접 뿌리지 않아요",
+    "source": "엄마는 늦깎이 대학생 공부노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h156-learning-styles",
+    "type": "list",
+    "title": "시각형·청각형\n맞춤 공부?",
+    "hook": "나는 시각형,\n그림으로만 공부할까요?",
+    "items": [
+      "선호하는 방식은 있어요",
+      "맞춤 효과 근거는 부족",
+      "내용에 맞는 방법 쓰기"
+    ],
+    "bubble": "지도는 그림, 발음은 소리",
+    "source": "출처: Pashler 외(2008), PSPI"
   }
 ]
