@@ -8257,5 +8257,145 @@
     ],
     "bubble": "일정은 진흥원 공고로",
     "source": "출처: 국가평생교육진흥원 독학학위제"
+  },
+  {
+    "id": "m066-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 셋째 수요일,\n벌써 한 주 절반?",
+    "body": "한 주의 한가운데\n어깨 한 번 쭉 펴고\n\n남은 날도\n천천히 가 봐요.",
+    "bubble": "반 왔어요",
+    "speaker": "choko",
+    "source": "초코송이 아침 한 줄 #066"
+  },
+  {
+    "id": "117-effort-poem",
+    "type": "vs",
+    "title": "오래 걸렸다는 말에\n더 좋아 보였어요",
+    "hook": "4시간 vs 18시간,\n어느 시가 더 좋아요?",
+    "left_head": "4시간",
+    "left": [
+      "점수 낮게",
+      "값도 낮게"
+    ],
+    "right_head": "18시간",
+    "right": [
+      "더 좋다고 평가",
+      "값도 높게"
+    ],
+    "bubble": "시는 똑같았어요",
+    "speaker": "song-e",
+    "source": "출처: Kruger 외(2004), JESP"
+  },
+  {
+    "id": "119-ice-cream-cup",
+    "type": "vs",
+    "title": "넘치는 작은 컵이\n더 비싸 보였어요",
+    "hook": "7온스 vs 8온스,\n더 낼 아이스크림은?",
+    "left_head": "7온스",
+    "left": [
+      "꽉 찬 작은 컵",
+      "2.26달러"
+    ],
+    "right_head": "8온스",
+    "right": [
+      "덜 찬 큰 컵",
+      "1.66달러"
+    ],
+    "bubble": "양은 8온스가 많아요",
+    "speaker": "choko",
+    "source": "출처: Hsee(1998), J. Behav. Decis. Making"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s159-breast-1966",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 37",
+    "title": "1966년생 어머니\n유방암 검진 차례",
+    "hook": "1966년생 어머니,\n유방암 검진 받으셨어요?",
+    "items": [
+      "여성 40세부터 2년마다",
+      "짝수년생은 2026년",
+      "12월 31일까지 받아요"
+    ],
+    "bubble": "유방촬영으로 해요",
+    "source": "출처: 국가암정보센터 국가암검진 안내"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s160-ltc-copay",
+    "type": "list",
+    "title": "장기요양 비용\n본인부담 20%",
+    "hook": "어머니 요양원 비용,\n본인부담 몇 %?",
+    "items": [
+      "집에서 받으면 15%",
+      "요양원은 20%",
+      "식사재료비는 따로"
+    ],
+    "bubble": "감경 대상도 있어요",
+    "source": "출처: 국민건강보험공단 장기요양 급여비용"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s161-night-urine",
+    "type": "list",
+    "title": "소변 횟수\n기준 숫자",
+    "hook": "아버지 밤에 소변,\n2번 넘게 깨세요?",
+    "items": [
+      "낮에는 4~6번 정도",
+      "밤에는 0~1번 정도",
+      "잦아지면 진료 상담"
+    ],
+    "bubble": "횟수부터 적어 봐요",
+    "source": "출처: 서울대학교병원 의학정보(빈뇨)"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h160-closet-hanger",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 37",
+    "title": "옷장 행거\n10분 정리",
+    "hook": "옷장 행거 꽉 찼나요,\n10분이면 될까요?",
+    "items": [
+      "올겨울 안 입은 옷 빼기",
+      "같은 종류끼리 모으기",
+      "옷걸이 한 종류로"
+    ],
+    "bubble": "사이가 보이면 끝",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h161-pen-cup",
+    "type": "list",
+    "title": "펜꽂이\n5분 비우기",
+    "hook": "책상 펜꽂이,\n펜 몇 자루인가요?",
+    "items": [
+      "다 쏟아 써 보기",
+      "안 나오는 펜 버리기",
+      "자주 쓰는 3자루만"
+    ],
+    "bubble": "과제 전에 해요",
+    "source": "엄마는 늦깎이 대학생 공부노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h162-font-size",
+    "type": "list",
+    "title": "큰 글씨는\n잘 외운 느낌만",
+    "hook": "큰 글씨로 보면,\n더 잘 외울까요?",
+    "items": [
+      "48pt·18pt로 단어 공부",
+      "큰 글씨가 낫다고 예상",
+      "실제 기억은 차이 없음"
+    ],
+    "bubble": "느낌 말고 시험으로",
+    "source": "출처: Rhodes·Castel(2008), JEP:General"
   }
 ]
