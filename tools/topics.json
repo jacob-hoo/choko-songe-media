@@ -8397,5 +8397,145 @@
     ],
     "bubble": "느낌 말고 시험으로",
     "source": "출처: Rhodes·Castel(2008), JEP:General"
+  },
+  {
+    "id": "m067-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 셋째 목요일,\n따뜻한 물 한 잔?",
+    "body": "찬 아침엔\n따뜻한 물 한 잔부터\n\n천천히 데우고\n하루를 열어요.",
+    "bubble": "손이 먼저 녹아요",
+    "speaker": "song-e",
+    "source": "초코송이 아침 한 줄 #067"
+  },
+  {
+    "id": "120-cookie-jar",
+    "type": "vs",
+    "title": "두 개 남은 병의 쿠키가\n더 맛있어 보였어요",
+    "hook": "쿠키 10개 병 vs 2개 병,\n어느 쪽이 맛있을까요?",
+    "left_head": "10개 병",
+    "left": [
+      "같은 쿠키",
+      "덜 끌렸어요"
+    ],
+    "right_head": "2개 병",
+    "right": [
+      "같은 쿠키",
+      "더 갖고 싶었어요"
+    ],
+    "bubble": "쿠키는 똑같았어요",
+    "speaker": "choko",
+    "source": "출처: Worchel 외(1975), JPSP"
+  },
+  {
+    "id": "121-snack-later",
+    "type": "vs",
+    "title": "다음 주 간식은\n과일을 골랐어요",
+    "hook": "다음 주 간식 vs 지금 간식,\n과일 고를까요?",
+    "left_head": "1주 뒤 간식",
+    "left": [
+      "미리 고르면",
+      "과일이 많았어요"
+    ],
+    "right_head": "지금 간식",
+    "right": [
+      "바로 고르면",
+      "과자가 많았어요"
+    ],
+    "bubble": "배고플 땐 달라져요",
+    "speaker": "song-e",
+    "source": "출처: Read·van Leeuwen(1998), OBHDP"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s162-lung-1972",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 38",
+    "title": "흡연 아버지\n폐암 검진 기준",
+    "hook": "1972년생 흡연 아버지,\n폐암 검진 대상?",
+    "items": [
+      "만 54~74세 흡연자",
+      "30갑년 이상 흡연",
+      "2년마다 저선량 CT"
+    ],
+    "bubble": "한 갑×30년이 30갑년",
+    "source": "출처: 국가암정보센터 국가암검진 안내"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s163-dementia-drug",
+    "type": "list",
+    "title": "치매 약값\n월 3만 원 지원",
+    "hook": "어머니 치매 약값,\n월 3만 원 지원?",
+    "items": [
+      "만 60세 이상 치매 진단",
+      "약값·진료비 본인부담",
+      "월 3만·연 36만 원까지"
+    ],
+    "bubble": "치매안심센터에 신청",
+    "source": "출처: 보건복지부 치매치료관리비 지원"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s164-cold-alert",
+    "type": "list",
+    "title": "한파주의보\n기준 온도",
+    "hook": "아침 영하 12도,\n한파주의보일까요?",
+    "items": [
+      "주의보 영하 12도 이틀",
+      "경보 영하 15도 이틀",
+      "급강하 기준도 따로"
+    ],
+    "bubble": "외출은 낮에 해요",
+    "source": "출처: 기상청 특보 발표기준"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h163-detergent-tray",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 38",
+    "title": "세탁기 세제통\n10분 닦기",
+    "hook": "세탁기 세제통 끈적한 때,\n10분이면 닦일까요?",
+    "items": [
+      "설명서대로 통 빼기",
+      "따뜻한 물에 불리기",
+      "솔로 닦고 말리기"
+    ],
+    "bubble": "빼는 법부터 봐요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h164-keep-testing",
+    "type": "list",
+    "title": "맞힌 카드도\n다시 시험",
+    "hook": "맞힌 단어 카드,\n바로 빼 버리세요?",
+    "items": [
+      "맞힌 뒤에도 계속 시험",
+      "1주 뒤 약 80% 기억",
+      "뺀 쪽은 33~36%"
+    ],
+    "bubble": "맞혀도 한 번 더",
+    "source": "출처: Karpicke·Roediger(2008), Science"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h165-microwave-mark",
+    "type": "list",
+    "title": "전자레인지\n용기 표시",
+    "hook": "반찬 통 데울 때,\n표시 보셨어요?",
+    "items": [
+      "'전자레인지용' 표시",
+      "뚜껑 조건은 따로",
+      "호일·금속은 빼기"
+    ],
+    "bubble": "불꽃 날 수 있어요",
+    "source": "출처: 식품의약품안전처 식품용 기구 안내"
   }
 ]
