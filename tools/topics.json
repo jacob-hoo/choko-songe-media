@@ -8537,5 +8537,145 @@
     ],
     "bubble": "불꽃 날 수 있어요",
     "source": "출처: 식품의약품안전처 식품용 기구 안내"
+  },
+  {
+    "id": "m068-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 셋째 금요일,\n한 주 잘 버텼나요?",
+    "body": "이번 주도\n여기까지 잘 왔어요\n\n오늘은 조금\n가볍게 걸어요.",
+    "bubble": "어깨 힘 빼고요",
+    "speaker": "choko",
+    "source": "초코송이 아침 한 줄 #068"
+  },
+  {
+    "id": "122-bronze-smile",
+    "type": "vs",
+    "title": "은메달보다\n동메달이 더 웃었어요",
+    "hook": "은메달 vs 동메달,\n누가 더 웃었을까요?",
+    "left_head": "은메달",
+    "left": [
+      "금메달과 비교",
+      "10점 중 4.8점"
+    ],
+    "right_head": "동메달",
+    "right": [
+      "노메달과 비교",
+      "10점 중 7.1점"
+    ],
+    "bubble": "비교 대상이 달라요",
+    "speaker": "choko",
+    "source": "출처: Medvec 외(1995), JPSP"
+  },
+  {
+    "id": "123-wine-price",
+    "type": "vs",
+    "title": "같은 와인도\n비싼 값표가 더 좋았어요",
+    "hook": "5달러 vs 45달러 표,\n같은 와인 맛은?",
+    "left_head": "5달러 표",
+    "left": [
+      "같은 와인",
+      "덜 좋다고 했어요"
+    ],
+    "right_head": "45달러 표",
+    "right": [
+      "같은 와인",
+      "더 좋다고 했어요"
+    ],
+    "bubble": "값표가 맛을 바꿔요",
+    "speaker": "song-e",
+    "source": "출처: Plassmann 외(2008), PNAS"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s165-integrated-care",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 39",
+    "title": "통합돌봄\n신청 대상",
+    "hook": "1961년생 부모님,\n통합돌봄 신청되나요?",
+    "items": [
+      "만 65세 이상 어르신",
+      "돌봄 필요도로 판단",
+      "주민센터·공단 지사 신청"
+    ],
+    "bubble": "가족이 대신 신청해요",
+    "source": "출처: 보건복지부 돌봄통합지원법 안내"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s166-welfare-gear",
+    "type": "list",
+    "title": "욕실 손잡이\n연 160만 원 한도",
+    "hook": "부모님 욕실 손잡이,\n장기요양으로 되나요?",
+    "items": [
+      "안전손잡이·미끄럼매트",
+      "연 한도 160만 원",
+      "본인부담 보통 15%"
+    ],
+    "bubble": "등급 받은 분 대상",
+    "source": "출처: 국민건강보험공단 복지용구 급여기준"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s167-ltc-limit-2027",
+    "type": "list",
+    "title": "재가 요양 한도\n2027년 인상",
+    "hook": "집에서 요양받는 부모님,\n내년 한도 늘어요?",
+    "items": [
+      "2027년 1월부터",
+      "중증 월 한도 인상",
+      "최대 월 37만8,500원"
+    ],
+    "bubble": "등급별 금액은 공단에",
+    "source": "출처: 보건복지부 장기요양위원회(2026.10.)"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h166-silicone-mold",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 39",
+    "title": "욕실 실리콘\n곰팡이 10분",
+    "hook": "욕실 실리콘 검은 곰팡이,\n10분이면 닦일까요?",
+    "items": [
+      "물기 닦고 창 열기",
+      "제품 표시대로 바르기",
+      "다른 세제와 안 섞기"
+    ],
+    "bubble": "환기는 꼭 해요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h167-parent-bookshelf",
+    "type": "list",
+    "title": "부모님 댁\n책장 정리",
+    "hook": "부모님 댁 책장,\n무거운 책은 어디에?",
+    "items": [
+      "무거운 책은 아래 칸",
+      "자주 보는 건 허리 높이",
+      "위 칸엔 가벼운 것만"
+    ],
+    "bubble": "꺼내기 쉬워져요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h168-brief-switch",
+    "type": "list",
+    "title": "50분 집중엔\n잠깐 딴 일",
+    "hook": "50분 공부,\n중간에 잠깐 쉬세요?",
+    "items": [
+      "50분 같은 과제만 하기",
+      "중간에 두 번 짧게 딴 일",
+      "딴 일 한 쪽만 유지"
+    ],
+    "bubble": "잠깐 고개 들어요",
+    "source": "출처: Ariga·Lleras(2011), Cognition"
   }
 ]
