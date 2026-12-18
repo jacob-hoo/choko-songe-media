@@ -8677,5 +8677,145 @@
     ],
     "bubble": "잠깐 고개 들어요",
     "source": "출처: Ariga·Lleras(2011), Cognition"
+  },
+  {
+    "id": "m069-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 셋째 토요일,\n늦잠 자도 될까요?",
+    "body": "주말 아침엔\n조금 늦어도 괜찮아요\n\n따뜻한 차 한 잔\n천천히 마셔요.",
+    "bubble": "이불 속 5분 더요",
+    "speaker": "song-e",
+    "source": "초코송이 아침 한 줄 #069"
+  },
+  {
+    "id": "124-towel-norm",
+    "type": "vs",
+    "title": "다른 손님 이야기에\n수건을 더 아꼈어요",
+    "hook": "환경 안내 vs 다른 손님,\n수건 재사용은?",
+    "left_head": "환경 보호 안내",
+    "left": [
+      "지구를 지켜요",
+      "35.1% 재사용"
+    ],
+    "right_head": "다른 손님 안내",
+    "right": [
+      "손님 대부분이",
+      "44.1% 재사용"
+    ],
+    "bubble": "남들 따라 해요",
+    "speaker": "choko",
+    "source": "출처: Goldstein 외(2008), JCR"
+  },
+  {
+    "id": "126-labor-illusion",
+    "type": "vs",
+    "title": "일하는 과정이 보이면\n더 값지게 느껴요",
+    "hook": "바로 결과 vs 찾는 과정,\n어느 쪽이 좋을까요?",
+    "left_head": "바로 결과",
+    "left": [
+      "즉시 보여 줌",
+      "덜 좋다고 했어요"
+    ],
+    "right_head": "찾는 과정",
+    "right": [
+      "기다려도",
+      "더 값지다고 했어요"
+    ],
+    "bubble": "수고가 보이면 달라요",
+    "speaker": "song-e",
+    "source": "출처: Buell·Norton(2011), Mgmt Sci"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s168-edentulous-1962",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 40",
+    "title": "이가 없어도\n임플란트 보험",
+    "hook": "1962년생 부모님,\n이 없어도 임플란트?",
+    "items": [
+      "2027년 1월부터",
+      "치아 없어도 대상",
+      "만 65세 평생 2개"
+    ],
+    "bubble": "치과에서 먼저 물어요",
+    "source": "출처: 보건복지부 건강보험정책심의위원회"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s169-pension-rate-10",
+    "type": "list",
+    "title": "국민연금 보험료\n10%로 올라요",
+    "hook": "직장 다니는 아버지,\n내년 연금 보험료는?",
+    "items": [
+      "2027년 1월부터 10%",
+      "직장인 본인은 5%",
+      "2033년 13%까지"
+    ],
+    "bubble": "회사가 절반 내요",
+    "source": "출처: 국민연금법(2025.3. 개정)"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s170-ltc-premium-2027",
+    "type": "list",
+    "title": "장기요양보험료\n월 1,100원 더",
+    "hook": "건강보험료 고지서,\n요양보험료 올라요?",
+    "items": [
+      "2027년 1월부터 인상",
+      "세대당 월평균 기준",
+      "재가 급여 한도도 늘어"
+    ],
+    "bubble": "고지서 한 줄 확인",
+    "source": "출처: 보건복지부 장기요양위원회(2026.10.)"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h169-shower-head",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 40",
+    "title": "샤워기 헤드\n물때 10분",
+    "hook": "샤워기 구멍 하얀 물때,\n10분이면 닦일까요?",
+    "items": [
+      "헤드 돌려서 빼기",
+      "구멍은 칫솔로 살살",
+      "물 틀어 헹궈 끼우기"
+    ],
+    "bubble": "설명서부터 봐요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h170-gas-valve",
+    "type": "list",
+    "title": "가스 중간밸브\n잠그기",
+    "hook": "요리 끝난 뒤,\n중간밸브 잠갔나요?",
+    "items": [
+      "불 끄고 중간밸브 잠금",
+      "관과 직각이면 잠김",
+      "오래 비울 땐 메인밸브도"
+    ],
+    "bubble": "손잡이 방향 봐요",
+    "source": "출처: 한국가스안전공사 가스안전 수칙"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h171-overlearning",
+    "type": "list",
+    "title": "많이 풀기보다\n나눠 풀기",
+    "hook": "같은 유형 문제,\n3개 vs 9개 차이는?",
+    "items": [
+      "3문제 vs 9문제 풀기",
+      "4주 뒤 점수 비슷",
+      "나눠 푼 쪽이 더 기억"
+    ],
+    "bubble": "나눠서 다시 풀어요",
+    "source": "출처: Rohrer·Taylor(2006), ACP"
   }
 ]
