@@ -8817,5 +8817,145 @@
     ],
     "bubble": "나눠서 다시 풀어요",
     "source": "출처: Rohrer·Taylor(2006), ACP"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s171-shingles-1976",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 41",
+    "title": "대상포진 백신\n50세부터",
+    "hook": "1976년생 부모님,\n대상포진 백신 나이?",
+    "items": [
+      "두 백신 모두 50세 이상",
+      "국가 무료접종은 아님",
+      "보건소 지원은 지역마다"
+    ],
+    "bubble": "보건소에 먼저 물어요",
+    "source": "출처: 질병관리청 예방접종도우미"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s172-livelihood-875",
+    "type": "list",
+    "title": "생계급여 87만 원\n2027 1인 기준",
+    "hook": "혼자 사는 부모님,\n월 87만 원 아래면?",
+    "items": [
+      "2027년 1월부터 적용",
+      "중위소득 32% 기준",
+      "1인 월 87만5,533원"
+    ],
+    "bubble": "주민센터·129 상담",
+    "source": "출처: 보건복지부 2027년 기준 중위소득"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s173-frailty-five",
+    "type": "list",
+    "title": "노쇠 신호\n5가지 확인",
+    "hook": "노쇠 신호 5가지,\n아버지는 몇 개?",
+    "items": [
+      "모르게 체중이 줄고",
+      "쉽게 지치고 덜 움직임",
+      "걸음 느리고 힘 약해짐"
+    ],
+    "bubble": "여러 개면 상담해요",
+    "source": "출처: 질병관리청 보도자료(2026.8.10.)"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h172-toothbrush-cup",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 41",
+    "title": "양치컵·칫솔꽂이\n물때 10분",
+    "hook": "양치컵 바닥 물때,\n10분이면 닦일까요?",
+    "items": [
+      "칫솔 빼고 컵 비우기",
+      "바닥은 솔로 문지르기",
+      "뒤집어 바짝 말리기"
+    ],
+    "bubble": "물 고이지 않게요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h173-teach-video",
+    "type": "list",
+    "title": "가르칠 준비보다\n직접 설명",
+    "hook": "가르칠 준비 vs 설명,\n뭐가 남을까요?",
+    "items": [
+      "준비만: 바로 시험 좋음",
+      "설명까지: 나중 시험 좋음",
+      "공부 뒤 말로 설명하기"
+    ],
+    "bubble": "휴대폰에 녹화해요",
+    "source": "출처: Fiorella·Mayer(2013), CEP"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h174-fridge-top",
+    "type": "list",
+    "title": "냉장고 위\n10분 비우기",
+    "hook": "냉장고 위,\n뭐 올려 두셨어요?",
+    "items": [
+      "무거운 물건 내리기",
+      "마른걸레로 먼지 닦기",
+      "위쪽 간격 설명서 확인"
+    ],
+    "bubble": "위가 비면 깔끔해요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "id": "m070-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 셋째 일요일,\n오늘은 뭐 하세요?",
+    "body": "일요일 아침엔\n계획 없이 걸어도 돼요\n\n찬 바람 한 번 쐬고\n따뜻하게 돌아와요.",
+    "bubble": "목도리 챙겨요",
+    "speaker": "choko",
+    "source": "초코송이 아침 한 줄 #070"
+  },
+  {
+    "id": "127-false-consensus",
+    "type": "vs",
+    "title": "내 선택을 남들도\n할 거라 믿어요",
+    "hook": "광고판 메고 걷기,\n남들은 몇 %가 할까?",
+    "left_head": "하겠다는 사람",
+    "left": [
+      "남들도 할 거야",
+      "62%로 예상"
+    ],
+    "right_head": "싫다는 사람",
+    "right": [
+      "남들도 싫을 거야",
+      "67%로 예상"
+    ],
+    "bubble": "내 눈으로 남을 봐요",
+    "speaker": "song-e",
+    "source": "출처: Ross·Greene·House(1977), JESP"
+  },
+  {
+    "id": "128-door-in-face",
+    "type": "vs",
+    "title": "큰 부탁 뒤의\n작은 부탁",
+    "hook": "부탁 순서만 바꾸면,\n승낙이 3배?",
+    "left_head": "작은 부탁만",
+    "left": [
+      "동물원 하루 동행",
+      "17% 승낙"
+    ],
+    "right_head": "큰 부탁 거절 뒤",
+    "right": [
+      "같은 작은 부탁",
+      "50% 승낙"
+    ],
+    "bubble": "거절 뒤엔 양보해요",
+    "speaker": "choko",
+    "source": "출처: Cialdini 외(1975), JPSP"
   }
 ]
