@@ -8957,5 +8957,140 @@
     "bubble": "거절 뒤엔 양보해요",
     "speaker": "choko",
     "source": "출처: Cialdini 외(1975), JPSP"
+  },
+  {
+    "id": "m071-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "12월 셋째 월요일,\n한 주 어떻게 열까요?",
+    "body": "월요일 아침엔\n할 일 하나만 골라요\n\n나머지는\n천천히 따라와요.",
+    "bubble": "차 한 잔부터",
+    "speaker": "song-e",
+    "source": "초코송이 아침 한 줄 #071"
+  },
+  {
+    "id": "129-missed-flight",
+    "type": "vs",
+    "title": "아깝게 놓치면\n더 속상해요",
+    "hook": "5분 차 vs 30분 차,\n누가 더 속상할까?",
+    "left_head": "30분 늦게 놓침",
+    "left": [
+      "비행기는 제때 떠남",
+      "덜 속상할 거야"
+    ],
+    "right_head": "5분 차로 놓침",
+    "right": [
+      "비행기가 늦게 떠남",
+      "96%가 더 속상"
+    ],
+    "bubble": "거의 될 뻔해서요",
+    "speaker": "song-e",
+    "source": "출처: Kahneman·Tversky(1982)"
+  },
+  {
+    "id": "130-hurry-help",
+    "type": "list",
+    "title": "급하면\n지나치기 쉬워요",
+    "hook": "약속에 늦을 때,\n도울 확률 10%?",
+    "items": [
+      "여유 있을 때 63% 도움",
+      "조금 급할 때 45%",
+      "많이 급할 때 10%"
+    ],
+    "bubble": "5분 일찍 나서요",
+    "speaker": "choko",
+    "source": "출처: Darley·Batson(1973), JPSP"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s174-culture-card-16",
+    "type": "list",
+    "badge": "봄날 수첩 · 몇 년생 시리즈 42",
+    "title": "문화누리카드\n16만 원",
+    "hook": "1962~66년생,\n문화누리 16만 원?",
+    "items": [
+      "수급·차상위 6세 이상",
+      "60~64세는 1만 원 더",
+      "올해분 12월 31일까지"
+    ],
+    "bubble": "남은 돈 확인해요",
+    "source": "출처: 문화체육관광부 문화누리카드"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s175-liver-screen-6m",
+    "type": "list",
+    "title": "간암 검진\n40세부터 6개월",
+    "hook": "B형간염 아버지,\n간암 검진 몇 달마다?",
+    "items": [
+      "만 40세 이상 간염 보유",
+      "간경변증이 있는 분도",
+      "초음파·혈액검사 함께"
+    ],
+    "bubble": "검진표 확인해요",
+    "source": "출처: 보건복지부 국가암검진"
+  },
+  {
+    "brand": "silver",
+    "speaker": "silver",
+    "id": "s176-icy-road-3",
+    "type": "list",
+    "title": "빙판길 낙상\n3가지 확인",
+    "hook": "빙판길 나가실 때,\n주머니에 손?",
+    "items": [
+      "주머니에서 손 빼기",
+      "보폭은 평소보다 짧게",
+      "미끄럼 덜한 신발"
+    ],
+    "bubble": "장갑 끼고 나가요",
+    "source": "출처: 질병관리청 겨울철 낙상 예방"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h175-screen-dust",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 42",
+    "title": "방충망 먼지\n10분 닦기",
+    "hook": "방충망 회색 먼지,\n10분이면 닦일까요?",
+    "items": [
+      "청소기 솔로 먼지 빼기",
+      "젖은 스펀지 위에서 아래",
+      "마른걸레로 물기 닦기"
+    ],
+    "bubble": "환기 전에 해요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h176-relearn-3",
+    "type": "list",
+    "title": "3번 맞히고\n3번 다시",
+    "hook": "단어 외울 때,\n몇 번 맞히면 될까요?",
+    "items": [
+      "처음엔 3번 맞힐 때까지",
+      "며칠 뒤 1번 맞을 때까지",
+      "그렇게 3번 더 복습"
+    ],
+    "bubble": "카드 뒤에 표시해요",
+    "source": "출처: Rawson·Dunlosky(2011), JEP:General"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h177-wrap-touch",
+    "type": "list",
+    "title": "랩 씌울 때\n이것 확인",
+    "hook": "랩 씌워 데울 때,\n음식에 닿나요?",
+    "items": [
+      "포장 주의 문구 보기",
+      "기름진 반찬엔 닿지 않게",
+      "뚜껑·그릇으로 덮기"
+    ],
+    "bubble": "띄워서 덮어요",
+    "source": "출처: 식품의약품안전처 컨슈머뉴스레터"
   }
 ]
