@@ -9092,5 +9092,97 @@
     ],
     "bubble": "띄워서 덮어요",
     "source": "출처: 식품의약품안전처 컨슈머뉴스레터"
+  },
+  {
+    "id": "m072-morning",
+    "type": "one",
+    "title": "초코송이의 아침 한 줄\n오늘의 마음",
+    "hook": "올해 남은 이틀,\n뭐 하고 싶어요?",
+    "body": "남은 이틀은\n정리보다 쉼부터\n\n수고한 나에게\n따뜻한 차 한 잔.",
+    "bubble": "올해도 고마웠어요",
+    "speaker": "choko",
+    "source": "초코송이 아침 한 줄 #072"
+  },
+  {
+    "id": "131-resolution-46",
+    "type": "vs",
+    "title": "새해 결심\n세운 쪽이 달라요",
+    "hook": "새해 결심 세우면,\n6개월 뒤 몇 %?",
+    "left_head": "결심 안 세움",
+    "left": [
+      "6개월 뒤 4% 성공"
+    ],
+    "right_head": "새해 결심 세움",
+    "right": [
+      "6개월 뒤 46% 성공"
+    ],
+    "bubble": "올해는 하나만요",
+    "speaker": "choko",
+    "source": "출처: Norcross 외(2002), J Clin Psychol"
+  },
+  {
+    "id": "133-regret-84",
+    "type": "vs",
+    "title": "후회는\n시간 따라 달라요",
+    "hook": "한 일 vs 안 한 일,\n평생 후회는?",
+    "left_head": "일주일 후회",
+    "left": [
+      "한 일 53%",
+      "안 한 일 47%"
+    ],
+    "right_head": "평생 후회",
+    "right": [
+      "한 일 16%",
+      "안 한 일 84%"
+    ],
+    "bubble": "미뤄 둔 그 일",
+    "speaker": "song-e",
+    "source": "출처: Gilovich·Medvec(1994), JPSP"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h178-bath-slipper",
+    "type": "list",
+    "badge": "엄마는 늦깎이 대학생 · 10분 살림 시리즈 43",
+    "title": "욕실 슬리퍼\n10분 닦기",
+    "hook": "욕실 슬리퍼 물때,\n10분이면 닦일까요?",
+    "items": [
+      "뒤집어 바닥 솔질",
+      "세제 푼 물에 헹구기",
+      "세워서 물 빼 말리기"
+    ],
+    "bubble": "욕실 청소 끝에 해요",
+    "source": "엄마는 늦깎이 대학생 살림노트"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h179-sleep-vocab",
+    "type": "list",
+    "title": "외운 뒤엔\n잠도 복습",
+    "hook": "단어 외우고,\n언제 자면 좋을까요?",
+    "items": [
+      "외우고 몇 시간 안에 자기",
+      "외운 시간대는 상관없음",
+      "밤새면 다음 날도 손해"
+    ],
+    "bubble": "밤 공부 뒤 바로 자요",
+    "source": "출처: Gais·Lucas·Born(2006), Learn Mem"
+  },
+  {
+    "brand": "mom",
+    "speaker": "mom",
+    "id": "h180-aluminum-pot",
+    "type": "list",
+    "title": "양은냄비\n이렇게 써요",
+    "hook": "김치·간장 음식,\n양은냄비에 두세요?",
+    "items": [
+      "짠 음식·신 음식 피하기",
+      "남은 음식 오래 두지 않기",
+      "찌그러진 냄비는 바꾸기"
+    ],
+    "bubble": "다른 그릇에 옮겨요",
+    "source": "출처: 식품의약품안전처(2026)"
   }
 ]
